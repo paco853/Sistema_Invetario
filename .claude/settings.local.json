@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /s /B \"c:\\\\Users\\\\aburg\\\\Desktop\\\\SistemaInvetariosDeportivos\\\\tienda-deportiva\")"
+    ]
+  }
+}
